@@ -9,7 +9,7 @@
   },
   "homepage": "https://kreatix.cc/ai-agents/claude-code/",
   "repository": "https://github.com/kreatixapp/kreatix",
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://kreatix.cc/ai-agents/claude/",
   "supportUrl": "https://kreatix.cc/support/",
   "privacyPolicyUrl": "https://kreatix.cc/privacy/",
