@@ -1,0 +1,14 @@
+{
+  "name": "kreatix",
+  "description": "Kreatix for Claude: schedule social media posts to all your accounts, plan a week and read the numbers.",
+  "owner": {
+    "name": "Kreatix"
+  },
+  "plugins": [
+    {
+      "name": "kreatix",
+      "source": "./",
+      "description": "Connects Claude to your Kreatix account and adds three skills: schedule one video everywhere, plan a week of posts, report on the numbers."
+    }
+  ]
+}

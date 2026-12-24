@@ -1,0 +1,33 @@
+{
+  "name": "kreatix",
+  "displayName": "Kreatix",
+  "version": "0.5.0",
+  "description": "Social media scheduler for many accounts. Post one video to all your Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest pages from Claude, plan the week and see how your posts did. Sign in with your Kreatix account.",
+  "author": {
+    "name": "Kreatix",
+    "url": "https://kreatix.cc"
+  },
+  "homepage": "https://kreatix.cc/ai-agents/claude-code/",
+  "repository": "https://github.com/kreatixapp/kreatix",
+  "icon": "./logo.png",
+  "documentationUrl": "https://kreatix.cc/ai-agents/claude/",
+  "supportUrl": "https://kreatix.cc/support/",
+  "privacyPolicyUrl": "https://kreatix.cc/privacy/",
+  "termsOfServiceUrl": "https://kreatix.cc/terms/",
+  "license": "MIT",
+  "keywords": [
+    "social media scheduler",
+    "schedule posts",
+    "content calendar",
+    "cross-posting",
+    "social media analytics",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook",
+    "linkedin",
+    "pinterest",
+    "threads",
+    "bluesky"
+  ]
+}
